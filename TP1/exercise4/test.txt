@@ -1,0 +1,9 @@
+int x = 10; ## declaration
+x = x + 1;
+
+/:* Calculation
+   of the value *:/
+float result = x * 2.5;
+
+int y = 1; /:**:/ y = y + 1;
+x = x /:* comment between two tokens *:/ + 1;

@@ -1,0 +1,38 @@
+## Overall test program for the mini-language
+int counter = 0, limit = 5;
+int total_price = 007, step = (+1);
+int minimum = (-32768), maximum = 32767;
+int offset = ( -8 );
+int abcdefghijklmnop = 16;
+int nom_ = 2, ifelse = 0, integer = 1;
+float rate = 0.5, measurement = (+3.5);
+float correction = ( -0.25 ), result = 0.0;
+
+/:* Calculation of the total
+   and update of the counter *:/
+while (counter < limit) {
+    total_price = total_price + step;
+    counter = counter + 1;
+}
+
+if (counter >= limit) {
+    result = (total_price * rate) + measurement;
+} else {
+    result = (total_price / 2.0) - correction;
+}
+
+if (total_price > 0) {
+    total_price = total_price - 1;
+}
+if (counter <= limit) {
+    result = result + correction;
+}
+if (counter == limit) {
+    ifelse = integer;
+}
+if (offset != 0) {
+    result = result / 2.0;
+}
+
+/:**:/
+return total_price;

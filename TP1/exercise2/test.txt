@@ -1,0 +1,7 @@
+abc x12 total_prix abc123
+123 007 3.14 45.67
+(+12) ( -8 ) (-3.5) (+0.25)
+nom__prix nom_ _nom
+abcdefghijklmnop abcdefghijklmnopq
+32767 32768 (-32768) (-32769) (+32767) (+32768)
+12. .75 12.5.6

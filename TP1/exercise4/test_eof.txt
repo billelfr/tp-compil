@@ -1,0 +1,2 @@
+int x = 1;
+## comment at the end of the file

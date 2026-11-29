@@ -1,0 +1,9 @@
+if
+ifelse
+integer
+x == 10
+x = 10
+a <= b
+a != b
+a - 8
+a (-8)

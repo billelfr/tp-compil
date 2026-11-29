@@ -1,0 +1,10 @@
+int x = 10;
+float b = 3.5;
+result = (a + 2) * b;
+total = number1 - number2;
+int temperature = (-8);
+float measurement = (+3.5);
+if (x >= 5) {
+    x = x + 1;
+    int a = 12;
+}

@@ -1,0 +1,43 @@
+## Overall test program for the mini-language
+int compteur = 0, limite = 5;
+int total_prix = 007, pas = (+1);
+int minimum = (-32768), maximum = 32767;
+int decalage = ( -8 );
+int abcdefghijklmnop = 16;
+int nom_ = 2, ifelse = 0, integer = 1;
+
+float taux = 0.5, mesure = (+3.5);
+float correction = ( -0.25 ), resultat = 0.0;
+
+/:* Calcul du total
+et mise a jour du compteur *:/
+
+while (compteur < limite) {
+    total_prix = total_prix + pas;
+    compteur = compteur + 1;
+}
+
+if (compteur >= limite) {
+    resultat = (total_prix * taux) + mesure;
+} else {
+    resultat = (total_prix / 2.0) - correction;
+}
+
+if (total_prix > 0) {
+    total_prix = total_prix - 1;
+}
+
+if (compteur <= limite) {
+    resultat = resultat + correction;
+}
+
+if (compteur == limite) {
+    ifelse = integer;
+}
+
+if (decalage != 0) {
+    resultat = resultat / 2.0;
+}
+
+/:**:/
+return total_prix;
